@@ -21,7 +21,7 @@ classifiers = [
 ]
 dependencies = [
     "pyarrow",
-    "singer-sdk[s3, ssh]~=0.54.0",
+    "singer-sdk[s3, ssh]>=0.54,<0.56",
     "typing-extensions>=4.15.0 ; python_full_version < '3.12'",
 ]
 
